@@ -251,11 +251,7 @@
     /* Subtle sign-off footer */
     .card-footer {
       padding: clamp(12px, 2.8vw, 16px) clamp(20px, 6vw, 32px);
-      display: flex;
-      flex-wrap: wrap;
-      align-items: baseline;
-      justify-content: space-between;
-      gap: 6px 16px;
+      text-align: center;
       border-top: 1px solid var(--divider-hairline);
       background-color: rgba(252, 251, 248, 0.94);
     }
@@ -267,16 +263,6 @@
       letter-spacing: 0.03em;
       color: var(--ink-muted);
       overflow-wrap: break-word;
-    }
-
-    .signature {
-      margin: 0 0 0 auto;
-      font-size: clamp(0.76rem, 2.3vw, 0.84rem);
-      line-height: 1.45;
-      letter-spacing: 0.04em;
-      font-weight: 700;
-      color: var(--accent-teal-deep);
-      white-space: nowrap;
     }
 
     /* Subtle helper control outside the postcard */
@@ -420,7 +406,6 @@
 
       <footer class="card-footer">
         <p class="signoff" id="signoff">— cheers to the year ahead</p>
-        <p class="signature" id="signature">-Tuttu</p>
       </footer>
     </article>
 
@@ -525,7 +510,6 @@
       const closingEl = document.getElementById("closing-stanza");
       const badgeEl = document.getElementById("year-badge");
       const signoffEl = document.getElementById("signoff");
-      const signatureEl = document.getElementById("signature");
       const imgEl = document.getElementById("postcard-image");
 
       if (to) {
@@ -549,10 +533,8 @@
 
       if (footer) {
         signoffEl.textContent = footer;
-      }
-
-      if (from) {
-        signatureEl.textContent = "-" + from;
+      } else if (from) {
+        signoffEl.textContent = "— cheers to the year ahead, " + from;
       }
 
       const pageTitle = to ? badge.toLowerCase() + " — for " + to : badge.toLowerCase();

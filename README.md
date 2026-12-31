@@ -17,7 +17,7 @@ You can customize any card without editing or redeploying:
 | Parameter | Default | Example |
 | --- | --- | --- |
 | `to` | *(hidden)* | `?to=Maya` |
-| `from` | `-Tuttu` *(bottom-right signature)* | `?from=Alex` |
+| `from` | *(none)* | `?from=Tuttu` |
 | `year` | `2027` | `?year=2028` |
 | `badge` | `happy new year {year}` | `?badge=skål%202027` |
 | `opening` | default opening stanza | `?opening=first%20line\|second%20line` |
