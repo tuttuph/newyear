@@ -1,0 +1,602 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>happy new year 2027</title>
+  <meta name="description" content="i wish you great sex, epic adventures, regenerative knee cartilage, and a little less bullshit." />
+  <meta name="theme-color" content="#2f6668" />
+  <link rel="canonical" href="https://tuttuph.github.io/newyear/" />
+
+  <!-- Open Graph / WhatsApp / Social Link Previews -->
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="New Year Postcard" />
+  <meta property="og:url" content="https://tuttuph.github.io/newyear/" />
+  <meta property="og:title" content="happy new year 2027" />
+  <meta property="og:description" content="i wish you great sex, epic adventures, regenerative knee cartilage, and a little less bullshit." />
+  <meta property="og:image" content="https://tuttuph.github.io/newyear/assets/postcard.jpg" />
+  <meta property="og:image:secure_url" content="https://tuttuph.github.io/newyear/assets/postcard.jpg" />
+  <meta property="og:image:type" content="image/jpeg" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="675" />
+  <meta property="og:image:alt" content="Misty coastal mountain fjord at golden hour along a winding cliffside trail." />
+
+  <!-- Twitter / X Card -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="happy new year 2027" />
+  <meta name="twitter:description" content="i wish you great sex, epic adventures, regenerative knee cartilage, and a little less bullshit." />
+  <meta name="twitter:image" content="https://tuttuph.github.io/newyear/assets/postcard.jpg" />
+  <meta name="twitter:image:alt" content="Misty coastal mountain fjord at golden hour along a winding cliffside trail." />
+
+  <!-- Inline Favicon (avoids 404 console error) -->
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%232f6668'/%3E%3Cpath d='M32 47s-15-9.4-15-20a8.6 8.6 0 0 1 15-5.7A8.6 8.6 0 0 1 47 27c0 10.6-15 20-15 20Z' fill='%23e03131'/%3E%3C/svg%3E" />
+
+  <style>
+    :root {
+      --bg-page: #f3f4f6;
+      --bg-card: #fcfbf8;
+      --ink-primary: #1f2428;
+      --ink-muted: #4b545b;
+      --ink-subtle: #646e75;
+      --accent-teal: #2f6668;
+      --accent-teal-deep: #245052;
+      --accent-heart: #c92a2a;
+      --badge-bg: #f8faf9;
+      --badge-border: rgba(255, 255, 255, 0.4);
+      --divider-hairline: rgba(31, 36, 40, 0.08);
+      --shadow-card:
+        0 24px 54px -22px rgba(20, 32, 34, 0.22),
+        0 8px 20px -10px rgba(20, 32, 34, 0.1),
+        0 0 0 1px rgba(31, 36, 40, 0.06);
+      --font-mono: "Courier New", Courier, "Liberation Mono", "DejaVu Sans Mono", ui-monospace, monospace;
+      --radius-card: 18px;
+    }
+
+    *,
+    *::before,
+    *::after {
+      box-sizing: border-box;
+    }
+
+    html {
+      -webkit-text-size-adjust: 100%;
+    }
+
+    body {
+      margin: 0;
+      min-height: 100vh;
+      min-height: 100svh;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      padding: clamp(12px, 2vw, 18px) clamp(14px, 4vw, 24px);
+      background-color: var(--bg-page);
+      background-image:
+        radial-gradient(circle at 18% 12%, rgba(47, 102, 104, 0.055), transparent 45%),
+        radial-gradient(circle at 82% 88%, rgba(47, 102, 104, 0.045), transparent 45%);
+      color: var(--ink-primary);
+      font-family: var(--font-mono);
+      overflow-x: hidden;
+    }
+
+    .stage {
+      width: 100%;
+      max-width: 520px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .postcard {
+      width: 100%;
+      background-color: var(--bg-card);
+      /* Very subtle uncoated-cotton paper grain */
+      background-image:
+        radial-gradient(rgba(31, 36, 40, 0.025) 0.55px, transparent 0.55px),
+        linear-gradient(180deg, rgba(255, 255, 255, 0.6) 0%, rgba(246, 243, 236, 0.35) 100%);
+      background-size: 4px 4px, 100% 100%;
+      border-radius: var(--radius-card);
+      box-shadow: var(--shadow-card);
+      overflow: hidden;
+      animation: card-arrive 0.65s cubic-bezier(0.22, 1, 0.36, 1) both;
+    }
+
+    @keyframes card-arrive {
+      from {
+        opacity: 0;
+        transform: translateY(14px) scale(0.988);
+      }
+      to {
+        opacity: 1;
+        transform: none;
+      }
+    }
+
+    .message-section {
+      padding: clamp(26px, 5vw, 38px) clamp(24px, 7vw, 44px) clamp(24px, 4.5vw, 34px);
+      text-align: center;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: clamp(14px, 3vw, 20px);
+    }
+
+    .salutation {
+      margin: 0;
+      font-size: clamp(0.84rem, 2.6vw, 0.94rem);
+      line-height: 1.45;
+      letter-spacing: 0.04em;
+      color: var(--accent-teal);
+      font-weight: 700;
+      overflow-wrap: anywhere;
+    }
+
+    .salutation[hidden] {
+      display: none;
+    }
+
+    .stanza {
+      margin: 0;
+      max-width: 100%;
+      font-size: clamp(0.94rem, 3.25vw, 1.12rem);
+      line-height: 1.58;
+      letter-spacing: -0.01em;
+      color: var(--ink-primary);
+      overflow-wrap: break-word;
+    }
+
+    .stanza-line {
+      display: block;
+    }
+
+    .pivot {
+      margin: clamp(2px, 0.8vw, 6px) 0;
+      max-width: 100%;
+      font-size: clamp(1.36rem, 4.7vw, 1.76rem);
+      line-height: 1.3;
+      font-weight: 700;
+      letter-spacing: 0.01em;
+      color: var(--ink-primary);
+      text-align: center;
+      overflow-wrap: break-word;
+    }
+
+    .pivot-text {
+      white-space: pre-wrap;
+    }
+
+    .heart-glyph {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      vertical-align: -0.14em;
+      width: 0.94em;
+      height: 0.94em;
+      margin: 0 0.03em;
+      color: var(--accent-heart);
+      transition: transform 0.25s cubic-bezier(0.34, 1.56, 0.64, 1);
+    }
+
+    .heart-glyph svg {
+      width: 100%;
+      height: 100%;
+      display: block;
+      fill: currentColor;
+      filter: drop-shadow(0 2px 6px rgba(201, 42, 42, 0.22));
+    }
+
+    .postcard:hover .heart-glyph,
+    .pivot:focus-within .heart-glyph {
+      transform: scale(1.12);
+    }
+
+    /* Teal accent divider band & pill badge */
+    .accent-band {
+      position: relative;
+      background-color: var(--accent-teal);
+      background-image: linear-gradient(180deg, #336d6f 0%, var(--accent-teal) 55%, var(--accent-teal-deep) 100%);
+      padding: clamp(14px, 3vw, 18px) 20px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .year-badge {
+      margin: 0;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      padding: 0.48em 1.34em;
+      background-color: var(--badge-bg);
+      color: var(--accent-teal-deep);
+      border: 1px solid var(--badge-border);
+      border-radius: 999px;
+      font-size: clamp(0.76rem, 2.4vw, 0.86rem);
+      font-weight: 700;
+      line-height: 1.2;
+      letter-spacing: 0.14em;
+      text-transform: lowercase;
+      box-shadow: 0 4px 12px rgba(15, 38, 40, 0.22);
+      white-space: nowrap;
+      max-width: 100%;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+
+    /* Full-bleed landscape photo */
+    .photo-frame {
+      margin: 0;
+      width: 100%;
+      aspect-ratio: 16 / 9;
+      max-height: 256px;
+      background-color: #20373a;
+      overflow: hidden;
+      position: relative;
+    }
+
+    .photo-frame img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center 48%;
+      display: block;
+      transition: transform 0.8s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+
+    .postcard:hover .photo-frame img {
+      transform: scale(1.02);
+    }
+
+    /* Subtle sign-off footer */
+    .card-footer {
+      padding: clamp(12px, 2.8vw, 16px) clamp(20px, 6vw, 32px);
+      text-align: center;
+      border-top: 1px solid var(--divider-hairline);
+      background-color: rgba(252, 251, 248, 0.94);
+    }
+
+    .signoff {
+      margin: 0;
+      font-size: clamp(0.76rem, 2.3vw, 0.84rem);
+      line-height: 1.45;
+      letter-spacing: 0.03em;
+      color: var(--ink-muted);
+      overflow-wrap: break-word;
+    }
+
+    /* Subtle helper control outside the postcard */
+    .toolbar {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+      width: 100%;
+      min-height: 32px;
+    }
+
+    .copy-btn {
+      appearance: none;
+      border: 1px solid rgba(47, 102, 104, 0.22);
+      background: rgba(255, 255, 255, 0.72);
+      color: var(--accent-teal-deep);
+      font-family: var(--font-mono);
+      font-size: 0.74rem;
+      letter-spacing: 0.04em;
+      padding: 7px 14px;
+      border-radius: 999px;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      backdrop-filter: blur(6px);
+      transition: background-color 0.2s ease, border-color 0.2s ease, color 0.2s ease, transform 0.15s ease;
+    }
+
+    .copy-btn:hover {
+      background: #ffffff;
+      border-color: rgba(47, 102, 104, 0.45);
+      transform: translateY(-1px);
+    }
+
+    .copy-btn:active {
+      transform: translateY(0);
+    }
+
+    .copy-btn:focus-visible {
+      outline: 2px solid var(--accent-teal);
+      outline-offset: 2px;
+    }
+
+    .copy-btn svg {
+      width: 13px;
+      height: 13px;
+      stroke: currentColor;
+      fill: none;
+      stroke-width: 1.8;
+      stroke-linecap: round;
+      stroke-linejoin: round;
+    }
+
+    .sr-only {
+      position: absolute;
+      width: 1px;
+      height: 1px;
+      padding: 0;
+      margin: -1px;
+      overflow: hidden;
+      clip: rect(0, 0, 0, 0);
+      white-space: nowrap;
+      border: 0;
+    }
+
+    @media (max-width: 380px) {
+      .year-badge {
+        letter-spacing: 0.1em;
+        padding: 0.48em 1.1em;
+      }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      .postcard,
+      .heart-glyph,
+      .photo-frame img,
+      .copy-btn {
+        animation: none !important;
+        transition: none !important;
+      }
+    }
+
+    @media print {
+      body {
+        background: #ffffff;
+        padding: 0;
+      }
+
+      .postcard {
+        box-shadow: none;
+        border: 1px solid #d9dce0;
+        animation: none;
+      }
+
+      .toolbar {
+        display: none;
+      }
+    }
+  </style>
+</head>
+<body>
+  <main class="stage">
+    <article class="postcard" id="postcard" aria-labelledby="year-badge">
+      <section class="message-section" aria-label="New Year greeting">
+        <p class="salutation" id="salutation" hidden></p>
+
+        <p class="stanza" id="opening-stanza">
+          <span class="stanza-line">i wish you peace, love</span>
+          <span class="stanza-line">and health... blah, blah, blah</span>
+        </p>
+
+        <p class="pivot" id="pivot-line">
+          <span>f</span><span class="heart-glyph" role="img" aria-label="heart"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/></svg></span><span>ck that.</span>
+        </p>
+
+        <p class="stanza" id="closing-stanza">
+          <span class="stanza-line">i wish you great sex</span>
+          <span class="stanza-line">epic adventures</span>
+          <span class="stanza-line">regenerative knee cartilage</span>
+          <span class="stanza-line">and a little less bullshit</span>
+        </p>
+      </section>
+
+      <header class="accent-band">
+        <h1 class="year-badge" id="year-badge">happy new year 2027</h1>
+      </header>
+
+      <figure class="photo-frame">
+        <img
+          id="postcard-image"
+          src="./assets/postcard.jpg"
+          alt="Misty coastal mountain fjord at golden hour along a winding cliffside trail"
+          width="1200"
+          height="675"
+          decoding="async"
+          fetchpriority="high"
+        />
+      </figure>
+
+      <footer class="card-footer">
+        <p class="signoff" id="signoff">— cheers to the year ahead</p>
+      </footer>
+    </article>
+
+    <div class="toolbar">
+      <button type="button" class="copy-btn" id="copy-link-btn" aria-label="Copy link to this postcard">
+        <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+          <path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71" />
+          <path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71" />
+        </svg>
+        <span id="copy-link-label">copy link</span>
+      </button>
+      <span class="sr-only" id="copy-status" role="status" aria-live="polite"></span>
+    </div>
+  </main>
+
+  <script>
+    (function () {
+      "use strict";
+
+      const DEFAULT_IMAGE = "./assets/postcard.jpg";
+      const HEART_SVG =
+        '<svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">' +
+        '<path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/>' +
+        "</svg>";
+
+      function cleanParam(value, maxLen) {
+        if (!value) return "";
+        return value.replace(/\s+/g, " ").trim().slice(0, maxLen);
+      }
+
+      function renderLines(container, rawText) {
+        const lines = rawText
+          .split(/\r?\n|\|/)
+          .map(function (line) {
+            return line.trim().slice(0, 120);
+          })
+          .filter(Boolean)
+          .slice(0, 8);
+
+        if (!lines.length) return;
+        container.textContent = "";
+        lines.forEach(function (line) {
+          const span = document.createElement("span");
+          span.className = "stanza-line";
+          span.textContent = line;
+          container.appendChild(span);
+        });
+      }
+
+      function renderPivotWithHearts(container, text) {
+        // Replace heart emoji characters with the crisp inline SVG heart while keeping all user text escaped.
+        const parts = text.split(/❤️|❤|♥/);
+        if (parts.length === 1) {
+          container.textContent = text;
+          return;
+        }
+        container.textContent = "";
+        parts.forEach(function (part, idx) {
+          if (part) {
+            const textSpan = document.createElement("span");
+            textSpan.className = "pivot-text";
+            textSpan.textContent = part;
+            container.appendChild(textSpan);
+          }
+          if (idx < parts.length - 1) {
+            const heart = document.createElement("span");
+            heart.className = "heart-glyph";
+            heart.setAttribute("role", "img");
+            heart.setAttribute("aria-label", "heart");
+            heart.innerHTML = HEART_SVG;
+            container.appendChild(heart);
+          }
+        });
+      }
+
+      function isSafeImageUrl(urlStr) {
+        if (!urlStr) return false;
+        if (/^(\.\/|\/|assets\/)[a-zA-Z0-9._\-\/]+$/.test(urlStr)) return true;
+        try {
+          const parsed = new URL(urlStr, window.location.href);
+          return parsed.protocol === "https:";
+        } catch (_err) {
+          return false;
+        }
+      }
+
+      const params = new URLSearchParams(window.location.search);
+
+      const to = cleanParam(params.get("to"), 60);
+      const from = cleanParam(params.get("from"), 60);
+      const year = cleanParam(params.get("year"), 16) || "2027";
+      const badge = cleanParam(params.get("badge"), 48) || "happy new year " + year;
+      const opening = params.get("opening");
+      const pivot = params.get("pivot");
+      const closing = params.get("closing");
+      const footer = cleanParam(params.get("footer"), 100);
+      const imgParam = (params.get("img") || "").trim();
+
+      const salutationEl = document.getElementById("salutation");
+      const openingEl = document.getElementById("opening-stanza");
+      const pivotEl = document.getElementById("pivot-line");
+      const closingEl = document.getElementById("closing-stanza");
+      const badgeEl = document.getElementById("year-badge");
+      const signoffEl = document.getElementById("signoff");
+      const imgEl = document.getElementById("postcard-image");
+
+      if (to) {
+        salutationEl.textContent = "dear " + to + ",";
+        salutationEl.hidden = false;
+      }
+
+      if (opening && opening.trim()) {
+        renderLines(openingEl, opening);
+      }
+
+      if (pivot && pivot.trim()) {
+        renderPivotWithHearts(pivotEl, cleanParam(pivot, 80));
+      }
+
+      if (closing && closing.trim()) {
+        renderLines(closingEl, closing);
+      }
+
+      badgeEl.textContent = badge.toLowerCase();
+
+      if (footer) {
+        signoffEl.textContent = footer;
+      } else if (from) {
+        signoffEl.textContent = "— cheers to the year ahead, " + from;
+      }
+
+      const pageTitle = to ? badge.toLowerCase() + " — for " + to : badge.toLowerCase();
+      document.title = pageTitle;
+
+      // Safe fallback to bundled asset if custom image URL fails
+      imgEl.addEventListener("error", function () {
+        if (imgEl.getAttribute("src") !== DEFAULT_IMAGE) {
+          imgEl.setAttribute("src", DEFAULT_IMAGE);
+        }
+      });
+
+      if (imgParam && isSafeImageUrl(imgParam)) {
+        imgEl.setAttribute("src", imgParam);
+      }
+
+      // Copy current postcard link (preserving query params)
+      const copyBtn = document.getElementById("copy-link-btn");
+      const copyLabel = document.getElementById("copy-link-label");
+      const copyStatus = document.getElementById("copy-status");
+      let resetTimer = null;
+
+      function showCopyFeedback(msg) {
+        copyLabel.textContent = msg;
+        copyStatus.textContent = msg;
+        clearTimeout(resetTimer);
+        resetTimer = setTimeout(function () {
+          copyLabel.textContent = "copy link";
+          copyStatus.textContent = "";
+        }, 2200);
+      }
+
+      copyBtn.addEventListener("click", function () {
+        const url = window.location.href;
+        if (navigator.clipboard && window.isSecureContext) {
+          navigator.clipboard
+            .writeText(url)
+            .then(function () {
+              showCopyFeedback("link copied");
+            })
+            .catch(function () {
+              showCopyFeedback("press ctrl+c / cmd+c");
+            });
+        } else {
+          const temp = document.createElement("input");
+          temp.value = url;
+          temp.setAttribute("readonly", "");
+          temp.style.position = "fixed";
+          temp.style.opacity = "0";
+          document.body.appendChild(temp);
+          temp.select();
+          try {
+            document.execCommand("copy");
+            showCopyFeedback("link copied");
+          } catch (_err) {
+            showCopyFeedback("copy from address bar");
+          }
+          document.body.removeChild(temp);
+        }
+      });
+    })();
+  </script>
+</body>
+</html>
